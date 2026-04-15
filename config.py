@@ -6,7 +6,7 @@ RANDOM_SEED = 42
 # ── Gemini API Key ──
 GEMINI_API_KEY = os.getenv(
     "GEMINI_API_KEY",
-    "AIzaSyDEZHWMI12FkNTQEb1fBzXGZlW0IRTTYY0"
+    "Your_API_KEY"
 )
 
 # ── Stage 1: Data Seeding ──
